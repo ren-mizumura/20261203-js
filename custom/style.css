@@ -1,0 +1,37 @@
+@charset "utf-8";
+
+.scroll-container {
+  height: 400vh;
+  position: relative;
+}
+
+.sticky-wrapper {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.fade-img {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.fade-img.active {
+  opacity: 1;
+}
+
+/* 基本スタイル */
+h2 {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  background-color: #000;
+  border: 3px solid #fff;
+  display: inline-block;
+  padding: 1rem;
+  color: #fff;
+}

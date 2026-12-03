@@ -1,0 +1,41 @@
+@charset "utf-8";
+
+.bg-color {
+  background: #e74c3c;
+  animation: change-color 10s infinite;
+  height: 80vh;
+}
+
+@keyframes change-color {
+  0%,
+  100% {
+    background: #e74c3c;
+  }
+  20% {
+    background: #f1c40f;
+  }
+  40% {
+    background: #1abc9c;
+  }
+  60% {
+    background: #3498db;
+  }
+  80% {
+    background: #9b59b6;
+  }
+}
+
+/* ランダムに変化する背景色 */
+.bg-random {
+    background: #e74c3c;
+    height: 80vh;
+    transition: background 3s;
+}
+
+/* 基本スタイル */
+h2 {
+    background: #000;
+    display: inline-block;
+    padding: 1rem;
+    color: #fff;
+}
